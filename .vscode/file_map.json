@@ -1,0 +1,18 @@
+{
+  "custom_functions.dart": {
+    "old_identifier_name": "CustomFunctions",
+    "new_identifier_name": "CustomFunctions",
+    "type": "F",
+    "is_deleted": false,
+    "current_checksum": "a8f0e65d93515191a8bf04b84854ac45547ab70ec6e2e494c7d0e8cbcd93e70d",
+    "original_checksum": "a8f0e65d93515191a8bf04b84854ac45547ab70ec6e2e494c7d0e8cbcd93e70d"
+  },
+  "pubspec.yaml": {
+    "old_identifier_name": "pubspec.yaml",
+    "new_identifier_name": "pubspec.yaml",
+    "type": "D",
+    "is_deleted": false,
+    "current_checksum": "6ece315bcd4fa7f05b6643b9b1bbf1a33a8496a9ffc7e457bdc6c65d5712afc6",
+    "original_checksum": "6ece315bcd4fa7f05b6643b9b1bbf1a33a8496a9ffc7e457bdc6c65d5712afc6"
+  }
+}
